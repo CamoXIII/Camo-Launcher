@@ -1,4 +1,4 @@
-![Camo Launcher](Camo.png)
+﻿![Camo Launcher](Camo.png)
 
 # Camo Launcher for Windows
 
@@ -10,7 +10,9 @@ A free Windows x64 desktop launcher and soundboard for gaming and streaming. Swi
 | --- | --- |
 | [![Dashboard](Dashboard.png)](Dashboard.png) | [![Soundboard](Board.png)](Board.png) |
 
-Screenshots use sample data from the 1.8.4 beta. Bring your own clips.
+[What’s new in the latest beta](https://camoxiii.github.io/Camo-Launcher/#whats-new)
+
+The 1.9.2 Soundboard adds live playback rings, built-in pictures and automatic saving for Audio & Voice. [See the waveform editor](Wave.png). Screenshots use sample data. Bring your own clips.
 
 ## Install or update
 
@@ -19,4 +21,6 @@ For a new installation, download **CamoBetaSetup.exe** from the latest public be
 ## Privacy
 
 Profiles, layouts and audio settings are stored locally. GitHub issues are public. Remove personal paths, logs, backups and private audio before sharing troubleshooting information.
+
+
 
