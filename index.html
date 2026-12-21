@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camo Launcher – Free Windows Launcher &amp; Soundboard</title>
+<meta name="description" content="Launch apps, switch profiles, restore multi-monitor window layouts and trigger soundboard clips with hotkeys or iCUE. Free public beta for Windows x64.">
+<link rel="canonical" href="https://camoxiii.github.io/Camo-Launcher/">
+<meta property="og:title" content="Camo Launcher | Windows launcher and soundboard">
+<meta property="og:image" content="https://camoxiii.github.io/Camo-Launcher/Camo.png">
+<meta property="og:description" content="Launch your apps. Restore your layout. Play your sounds.">
+<link rel="icon" href="CamoLauncher.ico">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#0e0919;color:#fcf9ff;font:17px/1.55 'Segoe UI',system-ui,sans-serif;scroll-padding:26px}
+body,figure,h1,h2,p{margin:0}body{background:radial-gradient(ellipse 80% 25% at 50% 26%,#281044,transparent)}
+.wrap{width:min(1120px,90%);margin:auto}a{color:#e3cfff;text-underline-offset:4px}a:hover,summary:hover{color:#70efff}
+nav,footer,.links,.brand,.actions,.tabs{display:flex;align-items:center;gap:clamp(12px,3vw,36px);flex-wrap:wrap}
+nav,footer{justify-content:space-between;padding:19px 0}nav a,footer a,.actions a{text-decoration:none;color:white}
+.brand{font-weight:750;letter-spacing:-.6px;font-size:21px;gap:10px}.brand img{width:38px}
+.links{font-size:15px;font-weight:550}
+.hero{position:relative;isolation:isolate;padding:clamp(40px,5vw,90px) 0 60px;background:#100921}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#10091dfa 0%,#10091dac 34%,transparent 66%),linear-gradient(0deg,#140b22 0%,transparent 35%),url(Banners.png) center center/ max(100%,2120px) auto no-repeat}
+.eyebrow{color:#81ffdf;letter-spacing:2px;font-size:13px;font-weight:750;text-transform:uppercase}
+h1,h2{line-height:1.08;letter-spacing:-.047em;text-wrap:balance}h1{font-size:clamp(42px,6.6vw,86px);margin:12px 0 14px}
+.tag{font-size:clamp(18px,1.75vw,24px);max-width:620px;text-shadow:0 2px 5px #10091d}
+.actions{gap:12px;margin:29px 0 12px}.actions a,button{font-family:inherit;font-size:16px;font-weight:600;padding:13px 22px;background:#211536eb;border:1px solid #896fac;border-radius:10px;cursor:pointer;color:white}
+.actions .primary{color:#0c0c21;background:#59edff;border-color:#59edff}.primary:hover{background:#affaff}button:hover,.actions a:not(.primary):hover{border-color:#6ef7ff}
+small,figcaption{font-size:14px;color:#d7cce7}section{padding:54px 0;border-bottom:1px solid #382849}
+#features{padding-top:0}.tabs{gap:8px;margin:0 0 18px}.tabs button{padding:9px 17px;font-size:15px;border-color:#503768}.tabs [aria-pressed=true]{background:#513076;border-color:#daafff}
+.shot{width:100%;display:block;border:1px solid #8051a4;border-radius:15px;box-shadow:0 16px 50px #06031266;cursor:zoom-in}
+figcaption{margin-top:13px}.pair{display:grid;grid-template-columns:1.18fr 1fr;gap:6%;align-items:center}
+h2{font-size:clamp(32px,4vw,50px);margin:12px 0 20px}p,li{color:#dfd6ed}
+details{border-bottom:1px solid #433058;padding:15px 0}details:last-child{border:0}summary{cursor:pointer;font-size:18px;font-weight:650}details p{margin:10px 0;max-width:78ch}
+details img{max-width:100%;width:410px;border-radius:10px}footer{font-size:15px}footer.wrap{padding:32px 0 58px}
+@media(max-width:760px){.pair{grid-template-columns:1fr;gap:25px}.hero{padding:125px 0 36px}.hero:before{background:linear-gradient(0deg,#140b22 10%,#140b22c9 51%,transparent 89%),url(Banners.png) 68% 54.4%/2150px auto no-repeat}.links{justify-content:space-between;width:100%}nav{gap:10px}.tabs button{padding:8px 11px;font-size:14px}.actions a{padding:13px 15px;font-size:15px}.tag{max-width:330px}section{padding:34px 0}}
+</style></head>
+<body><nav class="wrap"><a class="brand" href="./"><img alt="" src="CamoLauncher.ico">Camo Launcher</a>
+<div class="links"><a href="#features">Features</a><a href="#setup">Setup</a><a href="#faq">FAQ</a><a href="https://github.com/CamoXIII/Camo-Launcher">GitHub ↗</a></div></nav>
+<main><header class="hero"><div class="wrap">
+<div class="eyebrow">● &nbsp; Public beta &nbsp; / &nbsp; <span id="version">1.8.11</span></div>
+<h1>Camo Launcher</h1><div class="tag">Launch your apps. Restore your layout. Play your sounds.</div>
+<div class="actions"><a id="download" class="primary" href="https://github.com/CamoXIII/Camo-Launcher/releases/download/v1.8.11-beta/CamoBetaSetup.exe">↓ &nbsp; Download for Windows</a><a id="notes" href="https://github.com/CamoXIII/Camo-Launcher/releases/tag/v1.8.11-beta">Release notes</a></div>
+<small>Free &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; <a href="#setup">Installation guide</a></small></div></header>
+<div class="wrap"><section id="features" aria-label="Explore the launcher"><div class="tabs" role="group" aria-label="Screenshot gallery">
+<button aria-pressed="true">Dashboard</button><button aria-pressed="false">Layouts</button><button aria-pressed="false">Soundboard</button><button aria-pressed="false">Audio &amp; Voice</button><button aria-pressed="false">Updates</button></div>
+<figure><a id="zoom" href="Dashboard.png"><img class="shot" id="preview" src="Dashboard.png" alt="Camo Launcher dashboard with the Default profile and Quick Launch"></a>
+<figcaption aria-live="polite" id="caption">Switch profiles and launch your favorite apps. Select a screenshot to see it full size.</figcaption></figure></section>
+<section class="pair"><a href="Board.png"><img loading="lazy" class="shot" src="Board.png" alt="Soundboard with sample clips and the shortcut editor"></a><div><div class="eyebrow">Camo Soundboard</div><h2>Your soundboard, one key away.</h2><p>Import your own clips, assign shortcuts or iCUE triggers, and adjust the volume for each sound. Keep the board open when the launcher goes to the tray.</p><p><a href="#voice">Set up voice chat →</a></p></div></section>
+<section id="setup"><div class="eyebrow">Getting started</div><h2>Set up your first profile</h2>
+<details open><summary>01 &nbsp; Install the Windows beta</summary><p>Download <strong>CamoBetaSetup.exe</strong> from the official <a href="https://github.com/CamoXIII/Camo-Launcher/releases">GitHub releases</a>. The installer has no Windows publisher signature. Check the source before running it. Choose your shortcut preference, then select Install.</p><a href="Installer.png"><img loading="lazy" src="Installer.png" alt="Beta installer showing shortcut and library options"></a></details>
+<details><summary>02 &nbsp; Choose a theme and add apps</summary><p>Follow the welcome guide. Starting with Windows is optional. In Profiles, add the apps you want for gaming or streaming. Activate the profile when you’re ready to switch. Set launch delays in Startup Manager.</p><a href="Wizard1.png"><img loading="lazy" src="Wizard1.png" alt="Personalization step of the welcome guide"></a></details>
+<details><summary>03 &nbsp; Restore windows across monitors</summary><p>Arrange your open windows, then choose Capture current layout on the dashboard. Use Restore layout to bring them back. Open Layouts to check the display map.</p><a href="BetaLayouts.png"><img loading="lazy" src="BetaLayouts.png" alt="Layout editor and three displays"></a></details>
+<details id="voice"><summary>04 &nbsp; Send clips to Discord or a game</summary><p>In Soundboard → Audio &amp; Voice, set Local preview to your normal listening device. With Voicemeeter, choose the playback input routed to your voice bus. Select that bus’s output as the microphone in your chat app. Make sure your mic reaches the same bus.</p><p>With <a href="https://vb-audio.com/Cable/">VB-CABLE from VB-Audio</a>, send playback to CABLE Input and select CABLE Output as the chat microphone. Mix your mic into that route if you want both. Check your voice and a clip before joining a call.</p><a href="BetaAudio.png"><img loading="lazy" src="BetaAudio.png" alt="Soundboard playback and voice controls"></a></details></section>
+<section id="faq"><div class="eyebrow">FAQ</div><h2>Common questions</h2>
+<details><summary>Do I need iCUE or Voicemeeter?</summary><p>No. Use keyboard shortcuts and your regular speakers for local playback. Voice chat needs a shared audio route such as a mixer or virtual cable.</p></details>
+<details><summary>How do I update an existing installation?</summary><p>Open Settings → Updates → Check for updates. From 1.8.11 onward, choose Update &amp; Restart when offered. If an older beta cannot reach the feed, download the .camo file from <a href="https://github.com/CamoXIII/Camo-Launcher/releases">Releases</a> and use Open update file. In newer versions it’s under Advanced options.</p></details>
+<details><summary>Where are my settings stored?</summary><p>Profiles, layouts and sound settings stay on your PC. Online checks contact GitHub. Review exports before sharing them. Keep logs, backups, personal paths and audio out of public issues.</p></details>
+<details><summary>What’s coming next?</summary><p>Follow <a href="https://github.com/CamoXIII/Camo-Launcher/releases">release history</a> for shipped changes and <a href="https://github.com/CamoXIII/Camo-Launcher/issues">GitHub Issues</a> for feedback and feature requests. Include your beta version and steps to reproduce a bug.</p></details>
+</section></div></main>
+<footer class="wrap"><strong>Camo Launcher</strong><div class="links"><a href="https://github.com/CamoXIII/Camo-Launcher/releases">Release history</a><a href="https://github.com/CamoXIII/Camo-Launcher">GitHub</a><a href="https://github.com/CamoXIII/Camo-Launcher/issues/new">Report an issue ↗</a></div></footer>
+<script>
+const el=id=>document.getElementById(id);
+const panels=[['Dashboard','Switch profiles and launch your favorite apps.'],['BetaLayouts','Preview saved windows across your monitors.'],['Board','Organize your clips and assign shortcuts.'],['BetaAudio','Choose audio devices and voice controls.'],['Updates','Choose when to download and install updates.']];
+const buttons=document.querySelectorAll('.tabs button');
+buttons.forEach((b,i)=>b.onclick=()=>{
+ const [file,desc]=panels[i];
+ buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ el('zoom').href=el('preview').src=file+'.png';el('preview').alt=b.textContent+' — '+desc;
+ el('caption').textContent=desc+' Select a screenshot to see it full size.';
+});
+function openVoice(){if(location.hash==='#voice')el('voice').open=true}
+openVoice();addEventListener('hashchange',openVoice);
+async function refresh(){
+ const response=await fetch('./latest.txt',{cache:'no-cache'});
+ if(!response.ok)return;
+ const raw=(await response.text()).trim().split('.');
+ if(raw.length!==2)return;
+ const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+ const body=bytes(raw[0]),algo={name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'};
+ const key=await crypto.subtle.importKey('jwk',{kty:'RSA',n:'xYnDfTkE5XYTmGzGBWucgsPMXHJIqJNfVlSppJfM-SXoZwRS4_yNFPBhi-6EhrAFXln8yitbL7gSk4hxK1XA0g38WMaHMA_ZWWGfT_7dQ3dfG1C3Bh8ib736EQPv0--Y3ynRlypfE55ZIAwo5nN_7bWKncXdSjukKLsXa4rT2hWHFO59-sh93Yqwjs8VSCQ9UAf4IoPtuYsIkpVC_RhP7Jw4AhEGkI4C6HDmKF4wIcO9yEBbD6DPphza4xTkkSPViJN3cWpCN2PVsBj5cgE5C2CPRgvBBg2mIM0JRHn-HfHjwEyg5PTn9-KjMOg5nvo8-LJK3s25yVvM1tmkyVFujb5KNWR4sQojmbK0HKJYstte2UYhCJSRjW9ry_ouRrw-794zd6mgXVoST33LqwslIxhhBa9Z6ir492LpC0tB6TR-QBuEdpeoz7WNHyo6FXl8feUVbGWqm0BlstjYEGSNqy5oWNsT12fpIIgx75jncK8qv0NJr09xMLJgelK0RM6l',e:'AQAB'},algo,false,['verify']);
+ if(!await crypto.subtle.verify(algo,key,bytes(raw[1]),body))return;
+ const [product,v]=new TextDecoder().decode(body).split('\n');
+ if(product!=='CamoLauncherBeta-x64'||!/^\d+\.\d+\.\d+$/.test(v))return;
+ el('version').textContent=v;
+ el('notes').href='https://github.com/CamoXIII/Camo-Launcher/releases/tag/v'+v+'-beta';
+ el('download').href='https://github.com/CamoXIII/Camo-Launcher/releases/download/v'+v+'-beta/CamoBetaSetup.exe';
+}
+refresh().catch(()=>{});
+</script></body></html>
