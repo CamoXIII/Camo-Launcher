@@ -68,7 +68,7 @@ details img{max-width:100%;width:410px;border-radius:10px}footer{font-size:15px}
 <details><summary>Where are my settings stored?</summary><p>Profiles, layouts and sound settings stay on your PC. Online checks contact GitHub. Review exports before sharing them. Keep logs, backups, personal paths and audio out of public issues.</p></details>
 <details><summary>What’s coming next?</summary><p>Follow <a href="https://github.com/CamoXIII/Camo-Launcher/releases">release history</a> for shipped changes and <a href="https://github.com/CamoXIII/Camo-Launcher/issues">GitHub Issues</a> for feedback and feature requests. Include your beta version and steps to reproduce a bug.</p></details>
 </section></div></main>
-<footer class="wrap"><strong>Camo Launcher</strong><div class="links"><a href="https://github.com/CamoXIII/Camo-Launcher/releases">Release history</a><a href="https://github.com/CamoXIII/Camo-Launcher">GitHub</a><a href="https://github.com/CamoXIII/Camo-Launcher/issues/new">Report an issue ↗</a></div></footer>
+<footer class="wrap"><strong>Camo Launcher</strong><div class="links"><a href="https://github.com/CamoXIII/Camo-Launcher/releases">Release history</a><a href="https://github.com/CamoXIII/Camo-Launcher">GitHub</a><a href="https://github.com/CamoXIII/Camo-Launcher/issues/new">Report an issue ↗</a></div><small>We use <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> for cookie-free website statistics and button clicks. This site respects Do Not Track and Global Privacy Control.</small></footer>
 <script>
 const el=id=>document.getElementById(id);
 const panels=[['Dashboard','Switch profiles and launch your favorite apps.'],['BetaLayouts','Preview saved windows across your monitors.'],['Board','Choose clip artwork and follow overlapping sounds with live progress rings.'],['BetaAudio','Choose audio devices and voice controls.'],['Updates','Choose when to download and install updates.']];
@@ -130,6 +130,32 @@ async function refresh(){
  await showChanges(v,new TextDecoder().decode(body).split('\n').slice(4).join(' '));
 }
 refresh().catch(()=>{});
-</script></body></html>
-
+</script>
+<script>
+(() => {
+  if (location.origin !== 'https://camoxiii.github.io' ||
+      !['/Camo-Launcher/', '/Camo-Launcher/index.html'].includes(location.pathname) ||
+      navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  const root = 'https://github.com/CamoXIII/Camo-Launcher';
+  for (const a of document.querySelectorAll('a[href]')) {
+    let event;
+    if (a.id === 'download') event = 'download';
+    else if (a.id === 'notes' || a.id === 'patch') event = 'notes';
+    else if (a.href === root) event = 'github';
+    else continue;
+    a.dataset.goatcounterClick = 'camo-' + event;
+    a.dataset.goatcounterNoSession = '1';
+  }
+  const tracker = document.createElement('script');
+  tracker.async = true;
+  tracker.dataset.goatcounter = 'https://camoxiii.goatcounter.com/count';
+  tracker.src = 'https://gc.zgo.at/count.js';
+  tracker.onload = () => {
+    if (window.goatcounter && window.goatcounter.count)
+      window.goatcounter.count({path:'camo-view', title:'Page load', event:true, no_session:true});
+  };
+  document.head.appendChild(tracker);
+})();
+</script>
+</body></html>
 
