@@ -8,19 +8,16 @@ A free Windows x64 desktop launcher and soundboard for gaming and streaming. Swi
 
 | Dashboard | Soundboard |
 | --- | --- |
-| [![Dashboard](Dashboard.png)](Dashboard.png) | [![Soundboard](Board.png)](Board.png) |
+| [![Dashboard](Studio20.png)](Studio20.png) | [![Soundboard](SoundFull.png)](SoundFull.png) |
 
 [What’s new in the latest beta](https://camoxiii.github.io/Camo-Launcher/#whats-new)
 
-The 1.9.2 Soundboard adds live playback rings, built-in pictures and automatic saving for Audio & Voice. [See the waveform editor](Wave.png). Screenshots use sample data. Bring your own clips.
+Choose Studio or Essential, preview profiles, review startup times and arrange windows on a display map. Build playlists and test your audio in guided setup. Screenshots show sample data. Bring your own clips.
 
 ## Install or update
 
-For a new installation, download **CamoBetaSetup.exe** from the latest public beta release. The installer has no Windows publisher signature. Existing users can check **Settings → Updates**. If an older version cannot connect after the repository rename, select **Open update file** and choose the signed **.camo** package from Releases.
+[Read the 2.0.3 release notes](https://github.com/CamoXIII/Camo-Launcher/releases/tag/v2.0.3-beta). For a new installation, download **CamoBetaSetup.exe** from the latest public beta release. The installer has no Windows publisher signature. Existing users can check **Settings → Updates**. If an older version cannot connect after the repository rename, select **Open update file** and choose the signed **.camo** package from Releases.
 
 ## Privacy
 
 Profiles, layouts and audio settings are stored locally. GitHub issues are public. Remove personal paths, logs, backups and private audio before sharing troubleshooting information.
-
-
-
